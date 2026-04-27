@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="'Hiragino Sans','Yu Gothic UI','Yu Gothic','Helvetica Neue',Arial,sans-serif">
+  <rect width="800" height="700" fill="#fdf2f4"/>
+  <text x="40" y="50" font-size="28" font-weight="600" fill="#3a2228">春 — Spring</text>
+  <text x="40" y="76" font-size="13" fill="#6a4a52">hitotose.nvim · 桜色を背景に、撫子・紅梅・藤・若葉で彩る light テーマ</text>
+
+  <!-- Row 1: backgrounds + foreground -->
+  <rect x="40"  y="110" width="170" height="85" rx="4" fill="#fdf2f4" stroke="rgba(58,34,40,0.18)"/>
+  <text x="40"  y="213" font-size="12" font-weight="600" fill="#3a2228">桜色 sakurairo</text>
+  <text x="40"  y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#fdf2f4 · bg</text>
+
+  <rect x="225" y="110" width="170" height="85" rx="4" fill="#f5dde2" stroke="rgba(58,34,40,0.08)"/>
+  <text x="225" y="213" font-size="12" font-weight="600" fill="#3a2228">淡桜 awazakura</text>
+  <text x="225" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#f5dde2 · bg_dark</text>
+
+  <rect x="410" y="110" width="170" height="85" rx="4" fill="#f1d4d8" stroke="rgba(58,34,40,0.08)"/>
+  <text x="410" y="213" font-size="12" font-weight="600" fill="#3a2228">桜鼠 sakuranezu</text>
+  <text x="410" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#f1d4d8 · CursorLine</text>
+
+  <rect x="595" y="110" width="170" height="85" rx="4" fill="#3a2228" stroke="rgba(58,34,40,0.08)"/>
+  <text x="595" y="213" font-size="12" font-weight="600" fill="#3a2228">深紅 fukabeni</text>
+  <text x="595" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#3a2228 · fg</text>
+
+  <!-- Row 2: 桜 accents -->
+  <rect x="40"  y="255" width="170" height="85" rx="4" fill="#e07a9c" stroke="rgba(58,34,40,0.08)"/>
+  <text x="40"  y="358" font-size="12" font-weight="600" fill="#3a2228">撫子 nadeshiko</text>
+  <text x="40"  y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#e07a9c · @variable.builtin</text>
+
+  <rect x="225" y="255" width="170" height="85" rx="4" fill="#c25a8f" stroke="rgba(58,34,40,0.08)"/>
+  <text x="225" y="358" font-size="12" font-weight="600" fill="#3a2228">中紅梅 nakakoubai</text>
+  <text x="225" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#c25a8f · Identifier</text>
+
+  <rect x="410" y="255" width="170" height="85" rx="4" fill="#d6447a" stroke="rgba(58,34,40,0.08)"/>
+  <text x="410" y="358" font-size="12" font-weight="600" fill="#3a2228">紅梅 koubai</text>
+  <text x="410" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#d6447a · accent</text>
+
+  <rect x="595" y="255" width="170" height="85" rx="4" fill="#b03060" stroke="rgba(58,34,40,0.08)"/>
+  <text x="595" y="358" font-size="12" font-weight="600" fill="#3a2228">紅 kurenai</text>
+  <text x="595" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#b03060 · error</text>
+
+  <!-- Row 3: cool counterpoints -->
+  <rect x="40"  y="400" width="170" height="85" rx="4" fill="#9a7ab8" stroke="rgba(58,34,40,0.08)"/>
+  <text x="40"  y="503" font-size="12" font-weight="600" fill="#3a2228">藤 fuji</text>
+  <text x="40"  y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#9a7ab8 · purple</text>
+
+  <rect x="225" y="400" width="170" height="85" rx="4" fill="#5a87b8" stroke="rgba(58,34,40,0.08)"/>
+  <text x="225" y="503" font-size="12" font-weight="600" fill="#3a2228">露草 tsuyukusa</text>
+  <text x="225" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#5a87b8 · Function</text>
+
+  <rect x="410" y="400" width="170" height="85" rx="4" fill="#4f9ca8" stroke="rgba(58,34,40,0.08)"/>
+  <text x="410" y="503" font-size="12" font-weight="600" fill="#3a2228">浅葱 asagi</text>
+  <text x="410" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#4f9ca8 · Keyword</text>
+
+  <rect x="595" y="400" width="170" height="85" rx="4" fill="#5a9a9a" stroke="rgba(58,34,40,0.08)"/>
+  <text x="595" y="503" font-size="12" font-weight="600" fill="#3a2228">青磁 seiji</text>
+  <text x="595" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#5a9a9a · hint</text>
+
+  <!-- Row 4: warm + greens + comment -->
+  <rect x="40"  y="545" width="170" height="85" rx="4" fill="#7d9a48" stroke="rgba(58,34,40,0.08)"/>
+  <text x="40"  y="648" font-size="12" font-weight="600" fill="#3a2228">若葉 wakaba</text>
+  <text x="40"  y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#7d9a48 · String</text>
+
+  <rect x="225" y="545" width="170" height="85" rx="4" fill="#c89619" stroke="rgba(58,34,40,0.08)"/>
+  <text x="225" y="648" font-size="12" font-weight="600" fill="#3a2228">山吹 yamabuki</text>
+  <text x="225" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#c89619 · parameter</text>
+
+  <rect x="410" y="545" width="170" height="85" rx="4" fill="#d88068" stroke="rgba(58,34,40,0.08)"/>
+  <text x="410" y="648" font-size="12" font-weight="600" fill="#3a2228">鴇色 tokiiro</text>
+  <text x="410" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#d88068 · Number / Constant</text>
+
+  <rect x="595" y="545" width="170" height="85" rx="4" fill="#9a7782" stroke="rgba(58,34,40,0.08)"/>
+  <text x="595" y="648" font-size="12" font-weight="600" fill="#3a2228">葡萄鼠 budounezu</text>
+  <text x="595" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#6a4a52">#9a7782 · Comment</text>
+</svg>

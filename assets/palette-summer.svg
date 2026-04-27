@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="'Hiragino Sans','Yu Gothic UI','Yu Gothic','Helvetica Neue',Arial,sans-serif">
+  <rect width="800" height="700" fill="#131e2a"/>
+  <text x="40" y="50" font-size="28" font-weight="600" fill="#c4ccd6">夏 — Summer</text>
+  <text x="40" y="76" font-size="13" fill="#9aa4b2">hitotose.nvim · 紺青の海と老竹の森。彩度を抑えた dark テーマ</text>
+
+  <!-- Row 1: backgrounds + foreground -->
+  <rect x="40"  y="110" width="170" height="85" rx="4" fill="#131e2a" stroke="rgba(196,204,214,0.22)"/>
+  <text x="40"  y="213" font-size="12" font-weight="600" fill="#c4ccd6">紺青 konjou</text>
+  <text x="40"  y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#131e2a · bg</text>
+
+  <rect x="225" y="110" width="170" height="85" rx="4" fill="#0e1620" stroke="rgba(196,204,214,0.12)"/>
+  <text x="225" y="213" font-size="12" font-weight="600" fill="#c4ccd6">深海 shinkai</text>
+  <text x="225" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#0e1620 · bg_dark</text>
+
+  <rect x="410" y="110" width="170" height="85" rx="4" fill="#1a2738" stroke="rgba(196,204,214,0.12)"/>
+  <text x="410" y="213" font-size="12" font-weight="600" fill="#c4ccd6">薄紺青 usukonjou</text>
+  <text x="410" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#1a2738 · CursorLine</text>
+
+  <rect x="595" y="110" width="170" height="85" rx="4" fill="#c4ccd6" stroke="rgba(196,204,214,0.12)"/>
+  <text x="595" y="213" font-size="12" font-weight="600" fill="#c4ccd6">月白 geppaku</text>
+  <text x="595" y="230" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#c4ccd6 · fg</text>
+
+  <!-- Row 2: 海 — blues -->
+  <rect x="40"  y="255" width="170" height="85" rx="4" fill="#5e91c4" stroke="rgba(196,204,214,0.12)"/>
+  <text x="40"  y="358" font-size="12" font-weight="600" fill="#c4ccd6">露草 tsuyukusa</text>
+  <text x="40"  y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#5e91c4 · Function</text>
+
+  <rect x="225" y="255" width="170" height="85" rx="4" fill="#4a7fb8" stroke="rgba(196,204,214,0.12)"/>
+  <text x="225" y="358" font-size="12" font-weight="600" fill="#c4ccd6">空色 sorairo</text>
+  <text x="225" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#4a7fb8 · Type</text>
+
+  <rect x="410" y="255" width="170" height="85" rx="4" fill="#3a6494" stroke="rgba(196,204,214,0.12)"/>
+  <text x="410" y="358" font-size="12" font-weight="600" fill="#c4ccd6">縹 hanada</text>
+  <text x="410" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#3a6494 · info</text>
+
+  <rect x="595" y="255" width="170" height="85" rx="4" fill="#5fa8b8" stroke="rgba(196,204,214,0.12)"/>
+  <text x="595" y="358" font-size="12" font-weight="600" fill="#c4ccd6">浅葱 asagi</text>
+  <text x="595" y="375" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#5fa8b8 · Keyword</text>
+
+  <!-- Row 3: 森 — greens / teals -->
+  <rect x="40"  y="400" width="170" height="85" rx="4" fill="#4d8a85" stroke="rgba(196,204,214,0.12)"/>
+  <text x="40"  y="503" font-size="12" font-weight="600" fill="#c4ccd6">青磁 seiji</text>
+  <text x="40"  y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#4d8a85 · hint</text>
+
+  <rect x="225" y="400" width="170" height="85" rx="4" fill="#6a9376" stroke="rgba(196,204,214,0.12)"/>
+  <text x="225" y="503" font-size="12" font-weight="600" fill="#c4ccd6">老竹 oitake</text>
+  <text x="225" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#6a9376 · String</text>
+
+  <rect x="410" y="400" width="170" height="85" rx="4" fill="#4a7860" stroke="rgba(196,204,214,0.12)"/>
+  <text x="410" y="503" font-size="12" font-weight="600" fill="#c4ccd6">千歳緑 chitosemidori</text>
+  <text x="410" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#4a7860 · @variable.member</text>
+
+  <rect x="595" y="400" width="170" height="85" rx="4" fill="#305a44" stroke="rgba(196,204,214,0.12)"/>
+  <text x="595" y="503" font-size="12" font-weight="600" fill="#c4ccd6">常磐 tokiwa</text>
+  <text x="595" y="520" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#305a44 · diff add</text>
+
+  <!-- Row 4: 差し色 — warm accents + reds -->
+  <rect x="40"  y="545" width="170" height="85" rx="4" fill="#a89858" stroke="rgba(196,204,214,0.12)"/>
+  <text x="40"  y="648" font-size="12" font-weight="600" fill="#c4ccd6">鈍金 nibikin</text>
+  <text x="40"  y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#a89858 · parameter</text>
+
+  <rect x="225" y="545" width="170" height="85" rx="4" fill="#b08858" stroke="rgba(196,204,214,0.12)"/>
+  <text x="225" y="648" font-size="12" font-weight="600" fill="#c4ccd6">黄朽葉 kikuchiba</text>
+  <text x="225" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#b08858 · Number</text>
+
+  <rect x="410" y="545" width="170" height="85" rx="4" fill="#a85858" stroke="rgba(196,204,214,0.12)"/>
+  <text x="410" y="648" font-size="12" font-weight="600" fill="#c4ccd6">洗朱 araishu</text>
+  <text x="410" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#a85858 · soft red</text>
+
+  <rect x="595" y="545" width="170" height="85" rx="4" fill="#9a4040" stroke="rgba(196,204,214,0.12)"/>
+  <text x="595" y="648" font-size="12" font-weight="600" fill="#c4ccd6">深緋 fukahi</text>
+  <text x="595" y="665" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9aa4b2">#9a4040 · error</text>
+</svg>
